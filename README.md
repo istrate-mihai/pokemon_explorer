@@ -6,6 +6,8 @@ Built as the **Tier 3 exercise** in a structured 4-tier React learning path — 
 
 🔗 **Live demo:** [your-netlify-url]
 
+![PokéExplorer](pokemon_explorer.png)
+
 ---
 
 ## Learning Path Context
